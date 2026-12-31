@@ -56,7 +56,7 @@ themes:
       strip: [img/fig/t2cor_sub-Bibi_ses-01.png, img/fig/t2cor_sub-Bibi_ses-05.png, img/fig/t2cor_sub-Bibi_ses-10.png]
       labels: [92 d, 120 d, 155 d]
       caption: Coronal T2-weighted MRI of the same fetal baboon at three ages (BaboFet).
-    papers: [dienye2026characterization, bryant2026longitudinal, leguen2017genetic]
+    papers: [dienye2026spangyHUman, bryant2026longitudinal, leguen2017genetic]
     link: {label: The BaboFet project →, url: "https://oliviercoulon.github.io/babofet/"}
   - title: Comparative primate neuroimaging
     text: >-
